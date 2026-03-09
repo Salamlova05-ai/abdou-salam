@@ -138,8 +138,8 @@ footer{
 <!-- Contact -->
 <section id="contact">
 <h2>Contact</h2>
-<p>Email : abdousalam@example.com</p>
-<p>LinkedIn : linkedin.com/in/abdousalam</p>
+<p>Email : salamlova05@gmail.com</p>
+<p>LinkedIn : linkedin.com/in/AbdoulSalamy</p>
 </section>
 
 <!-- Footer -->
